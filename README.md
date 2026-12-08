@@ -21,7 +21,7 @@
 - Senior AI Researcher at DeltaX Co., Ltd. (AI Lab, 2021 ~ 2022)
 - Autonomous Driving Research Engineer at Beyless Co., Ltd. (Autonomous Driving Lab, 2022 ~ 2025)
 - Senior Autonomous Driving Researcher at Beyless Co., Ltd. (Autonomous Driving Lab, 2025 ~ 2026)
-- Senior (Staff) Research Engineer at Hanwha Systems (AI Team, 2026 ~ )
+- Senior Research Engineer at Hanwha Systems (AI Team, 2026 ~ )
 
 <div align=center>
 
