@@ -1,39 +1,33 @@
-### Hi there~! :) This is KunWoo's github!
+### Hi there~! :) This is Kun-Woo's GitHub!
 
-**I am an autonomous driving system developer**  
-:mans_shoe: I'm still learning and have a long~ way to go 
+**I am an AI research engineer with a background in RL and autonomous driving**  
+👞 I'm still learning and have a long~ way to go
 
-**I'm interested in ...**  
-:game_die: Overall Reinforcement Learning
+**I'm interested in ...**
 
-🚙 RL in Robotics control, Various technologies for Autonomous Driving
+🎲 Reinforcement learning in general
 
-🚗 Planning and Prediction using RL for Autonomous Driving
+🚙 RL for robotics control and various autonomous driving technologies
 
-:camera: 3D Perception based on lidar and fused sensors
+🚗 RL-based planning and prediction for autonomous driving
 
-**Here's My BIO**  
+📷 3D perception with LiDAR and sensor fusion
 
-- B.S. in Electronic Engineering from Kyung Hee University(2016 ~ 2020)
+**Here's my bio**
 
-- M.S in Deep Reinforcement Learning from Kyung Hee University(AISL, 2020 ~ 2021)
-
-- A.I Researcher in Deltax co. ltd.(AI Lab, 2021)
-
-- A.I Senior Researcher in Deltax co. ltd.(AI Lab, 2021 ~ 2022)
-
-- Autonomous Driving Research Engineer in Beyless co. ltd.(Autonomous Driving Lab, 2022 ~ 2025)
-- Autonomous Driving Senior Researcher in Beyless co. ltd.(Autonomous Driving Lab, 2025 ~ )
-
+- B.S. in Electronic Engineering, Kyung Hee University (2016 ~ 2020)
+- M.S. in Deep Reinforcement Learning, Kyung Hee University (AISL, 2020 ~ 2021)
+- AI Researcher at DeltaX Co., Ltd. (AI Lab, 2021)
+- Senior AI Researcher at DeltaX Co., Ltd. (AI Lab, 2021 ~ 2022)
+- Autonomous Driving Research Engineer at Beyless Co., Ltd. (Autonomous Driving Lab, 2022 ~ 2025)
+- Senior Autonomous Driving Researcher at Beyless Co., Ltd. (Autonomous Driving Lab, 2025 ~ 2026)
+- Senior (Staff) Research Engineer at Hanwha Systems (AI Team, 2026 ~ )
 
 <div align=center>
 
-  [![Facebook Badge](https://img.shields.io/badge/-Facebook-1877f2?style=flat-square&logo=facebook&logoColor=white&link=https://www.facebook.com/kunwoopark97)](https://www.facebook.com/kunwoopark97)
-  [![Gmail Badge](https://img.shields.io/badge/-Gmail-d14836?style=flat-square&logo=Gmail&logoColor=white&link=mailto:kunwoopark@khu.ac.kr)](mailto:kunwoopark@khu.ac.kr)
-  
-
+[![Facebook Badge](https://img.shields.io/badge/-Facebook-1877f2?style=flat-square&logo=facebook&logoColor=white&link=https://www.facebook.com/kunwoopark97)](https://www.facebook.com/kunwoopark97)
+[![Gmail Badge](https://img.shields.io/badge/-Gmail-d14836?style=flat-square&logo=Gmail&logoColor=white&link=mailto:kunwoopark@khu.ac.kr)](mailto:kunwoopark@khu.ac.kr)
 
 [![KunWoo Park's GitHub stats](https://github-readme-stats.vercel.app/api?username=kun-woo-park)](https://github.com/anuraghazra/github-readme-stats)
 
 </div>
-
